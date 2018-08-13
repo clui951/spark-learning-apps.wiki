@@ -16,3 +16,5 @@ Running jobs in general
 $ sbt compile; sbt run                   # basic scala applications
 $ sbt package; spark-submit ...          # spark applications
 ```
+
+Reference: (https://www.analyticsvidhya.com/blog/2017/01/scala/)
