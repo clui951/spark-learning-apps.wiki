@@ -10,3 +10,9 @@ Run spark-inverted-index
 $ sbt package
 $ spark-submit --master local --conf spark.eventLog.enabled=true --class SparkInvertedIndex.Driver target/scala-2.11/spark-inverted-index_2.11-0.0.1.jar
 ```
+
+Running jobs in general
+```
+$ sbt compile; sbt run                   # basic scala applications
+$ sbt package; spark-submit ...          # spark applications
+```
