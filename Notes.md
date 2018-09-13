@@ -18,3 +18,14 @@ $ sbt package; spark-submit ...          # spark applications
 ```
 
 Reference: (https://www.analyticsvidhya.com/blog/2017/01/scala/)
+
+
+Useful sbt commands
+```
+$ sbt compile
+$ sbt update
+$ sbt package
+$ sbt run
+$ sbt test
+$ sbt clean
+```
