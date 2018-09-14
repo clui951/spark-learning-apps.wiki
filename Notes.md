@@ -14,6 +14,7 @@ $ spark-submit --master local --conf spark.eventLog.enabled=true --class SparkIn
 Running jobs in general
 ```
 $ sbt compile; sbt run                   # basic scala applications
+$ sbt "runMain com.github.clui951.loganalyzer.ApplicationAccessLogMain -l src -o sr"
 $ sbt package; spark-submit ...          # spark applications
 ```
 
