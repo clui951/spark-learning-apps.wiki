@@ -33,6 +33,6 @@ $ sbt clean
 
 ```
 $ sbt assembly
-$ spark-submit --master local --conf spark.eventLog.enabled=true --class com.github.clui951.loganalyzer.ApplicationAccessLogMain target/scala-2.11/application-log-analyzer-spark-assembly-0.0.1.jar
 $ spark-submit --master local --conf spark.eventLog.enabled=true --class com.github.clui951.loganalyzer.ApplicationAccessLogMain target/scala-2.11/application-log-analyzer-spark-assembly-0.0.1.jar -l sample-api-logs/i-00423334440e1f673/ -o out.txt
+$ sbt "runMain com.github.clui951.loganalyzer.ApplicationAccessLogMain -l sample-api-logs/i-00423334440e1f673/ -o out.txt"
 ```
